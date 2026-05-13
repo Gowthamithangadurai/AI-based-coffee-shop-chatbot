@@ -26,7 +26,7 @@ coffee_bot/
 
 ## 🚀 Setup (follow in order)
 
-### 1. Get Gemini API Key (free)
+### 1. Get Groq API Key (free)
 → https://console.groq.com/keys
 → Sign in → Create API Key → Copy it
 
