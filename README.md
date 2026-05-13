@@ -2,7 +2,7 @@
 AI-powered coffee shop chatbot built with LangGraph ReAct agent, FastAPI, and Groq (LLaMA 3.3-70B). Features real-time WebSocket communication, 5 LangChain tools, PostgreSQL backend, and a React/Vite/Tailwind frontend.
 # ☕ Coffee Shop Chatbot
 
-**Stack:** Gemini 1.5 Flash · LangGraph · LangChain · FastAPI · PostgreSQL · React + Vite
+ **Stack:** Groq (LLaMA 3.3-70B) · LangGraph · LangChain · FastAPI · PostgreSQL · React + Vite
 
 ---
 
@@ -27,7 +27,7 @@ coffee_bot/
 ## 🚀 Setup (follow in order)
 
 ### 1. Get Gemini API Key (free)
-→ https://aistudio.google.com/app/apikey
+→ https://console.groq.com/keys
 → Sign in → Create API Key → Copy it
 
 ### 2. Create PostgreSQL database
@@ -49,7 +49,7 @@ copy .env.example .env
 
 Open `.env` and fill in:
 ```
-GOOGLE_API_KEY=your_gemini_key_here
+GROQ_API_KEY=your_groq_key_here
 DATABASE_URL=postgresql://postgres:YOUR_PG_PASSWORD@localhost:5432/coffee_shop
 ```
 
